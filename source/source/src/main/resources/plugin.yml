@@ -1,0 +1,5 @@
+name: ItemFrameTagFix
+version: 1.0.2
+main: dev.itemframetagfix.ItemFrameTagFix
+api-version: '26.3'
+description: Renders resource-pack textures as RGB pixel displays while looking at tagged signs or item frames.

@@ -1,0 +1,4 @@
+resource-pack: resource-pack.zip
+render-distance: 6.0
+max-texture-size: 32
+pixel-spacing: 0.035
